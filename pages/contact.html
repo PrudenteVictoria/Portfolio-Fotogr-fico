@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+
+<body bgcolor="#edebe7">
+	<br><br>
+	<h1 align="center">Contáctanos</h1>
+
+    <div style="background-image: url('../images/bgform.png'); background-size: cover; text-align: center; background-color: #a59d89; background-size: cover; padding: 80px; margin: 100px;"> <!--Estilo de tarjeta con imagen de fondo-->
+
+        <!--Formulario-->
+        <form action="/form-handler.php" target="_blank">
+            <label for="nombre">Nombre:</label><br><br>
+            <input type="text" id="nombre" name="nombre" required><br><br>
+    
+            <label for="apellido">Apellido:</label><br><br>
+            <input type="text" id="apellido" name="apellido" required><br><br><br><br>
+    
+            <label for="servicio">Servicio que desea:</label><br><br>
+            <select id="servicio" name="servicio" required>
+                <option value="evento-completo">Evento Completo</option>
+                <option value="evento-book">Evento + Book</option>
+                <option value="book">Book</option>
+            </select><br><br><br><br>
+    
+            <label>Servicios adicionales:</label>
+            <input type="checkbox" id="album" name="adicionales" value="album">
+            <label for="album">Álbum</label>
+    
+            <input type="checkbox" id="iluminacion" name="adicionales" value="iluminacion">
+            <label for="iluminacion">Iluminación</label>
+    
+            <input type="checkbox" id="cuadro" name="adicionales" value="cuadro">
+            <label for="cuadro">Cuadro</label>
+    
+            <input type="checkbox" id="libro-firmas" name="adicionales" value="libro-firmas">
+            <label for="libro-firmas">Libro de Firmas</label>
+    
+            <input type="checkbox" id="banner" name="adicionales" value="banner">
+            <label for="banner">Banner</label><br><br><br><br>
+    
+            <label for="email">Correo Electrónico:</label><br>
+            <input type="email" id="email" name="email" required><br><br><br>
+    
+            <label for="informacion">Agregar más información:</label><br>
+            <textarea id="informacion" name="informacion" rows="4" cols="50"></textarea><br><br>
+            <br><br>
+            <input type="submit" value="Enviar">
+        </form>
+        <br><br><br><br>
+        <!--Mapa-->
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d209566.35020634584!2d-58.78651358940076!3d-34.84430982375074!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcd59f002dab39%3A0x6a303ad8b359df4a!2sAlumbra%20Productora%20Audiovisual!5e0!3m2!1ses-419!2sar!4v1716420176182!5m2!1ses-419!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+	<br><br><br><br><br>
+
+	<!--Footer-->
+ 	<footer>
+ 		<center><img src="../images/logo.png" alt="Logo" style="width: 50px; height: 50px; align-self: center;"></center><br>
+    	<hr style="border-top: 1px solid black; width: 50%;" align="center">
+    	<p align="center">© 2024 Victoria Prudente Fotógrafa. Todos los derechos reservados.</p>
+
+        <!--Redes-->
+        <table align="center">
+            <tr>
+                <td><a href="https://www.facebook.com" target="_top"><img src="../images/facebook.png" alt="Facebook"    width="50"></a></td>
+                <td><a href="https://www.instagram.com" target="_top"><img src="../images/instagram.png" alt="  Instagram" width="50"></a></td>
+                <td><a href="https://x.com/?lang=es" target="_top"><img src="../images/x.png" alt="X" width="50"></a>   </td>
+            </tr>
+        </table>
+	</footer>
+</body>
+</html>
